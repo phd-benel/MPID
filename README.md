@@ -118,7 +118,6 @@ MPID can be used for research on:
 
 Explore other open-source projects related to our UAV-based power line inspection work:
 
-- [MPID](https://github.com/phd-benel/MPID) – Merged multi-type insulator dataset.
 - [IDID_Weather](https://github.com/phd-benel/weather_powerline_insulator) – Insulator detection under adverse weather conditions.
 - [PowerLine-MTYOLO](https://github.com/phd-benel/PowerLine-MTYOLO) – Multitask YOLO for cable segmentation and broken strand detection.
 - [VPMBGI](https://github.com/phd-benel/VPMBGI) – Vietnamese public merged dataset of broken glass insulators.
