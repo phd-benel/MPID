@@ -1,4 +1,6 @@
-# MPID : an open-source insulator dataset for UAV inspection of power lines
+# MPID: Merged Public Insulator Dataset for UAV-Based Power Line Inspection
+
+**An open-source multi-type insulator dataset containing 4,807 real-world UAV images and 7,850 annotated instances of glass, porcelain, and composite insulators for power line inspection, object detection, and computer vision research.**
 
 Hy, Peace be upon you,
 
