@@ -64,7 +64,6 @@ The main sources include:
 | **Insulator-2** | Insulator image collection | [Roboflow](https://universe.roboflow.com/akhilnits-gmail-com/insulator-2/dataset/4) |
 | **Insulator-full** | Insulator image collection | [Roboflow](https://universe.roboflow.com/wx-rycls/aza-6fucl) |
 
-*These links refer to original public resources used during dataset construction. Dataset Ninja is a discovery and documentation reference for IDID, not its original hosting institution.*
 
 ## 4. Dataset Construction and Annotation
 
@@ -117,7 +116,7 @@ MPID can be used for research on:
 
 ## 7. Related Research Projects
 
-Explore other open-source projects related to UAV-based power line inspection:
+Explore other open-source projects related to our UAV-based power line inspection work:
 
 - [MPID](https://github.com/phd-benel/MPID) – Merged multi-type insulator dataset.
 - [IDID_Weather](https://github.com/phd-benel/weather_powerline_insulator) – Insulator detection under adverse weather conditions.
@@ -140,8 +139,6 @@ If you use MPID in your research, please cite the:
   note      = {Version 2; peer review: 2 approved}
 }
 ```
-
-Please also acknowledge the original dataset sources and their authors when applicable.
 
 ## 9. License
 
@@ -176,7 +173,3 @@ MPID 整合了多个公开绝缘子数据集，覆盖不同的拍摄角度、距
 ## Contact
 
 For questions, suggestions, or research collaborations, please open an issue in this repository.
-
-**GitHub:** https://github.com/phd-benel/MPID
-
-**Dataset DOI:** https://doi.org/10.5281/zenodo.14604384
